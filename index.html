@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f0e9">
+<title>Swathi Shetty – Actress &amp; Model | Bangalore</title>
+<meta name="description" content="Official portfolio of Swathi Shetty, actress and model from Udupi, based in Bangalore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== COLORS AND FONTS (change here) ===== */
+:root{
+  --bg:#f8f0e9; --ink:#15211d; --green:#0f3d33; --green2:#0a2a23; --blush:#f1d3c8; --coral:#e0553b; --muted:#5f6b66; --line:#e4d3c7;
+  --serif:'Playfair Display',Georgia,serif; --sans:'Manrope','Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.8 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.ph{position:relative;overflow:hidden;background:var(--g,linear-gradient(160deg,#f1d3c8,#2e6a5a))}
+.ph::before{content:"S.S.";position:absolute;inset:0;display:grid;place-items:center;font:italic 700 4.5rem var(--serif);color:rgba(255,255,255,.4)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+.kicker{font:700 .74rem var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--coral)}
+h2{font:700 clamp(2.6rem,6vw,4.8rem)/1.02 var(--serif);margin:14px 0 22px;letter-spacing:-.01em}
+h2 i{font-weight:500;color:var(--coral)}
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.on{opacity:1;transform:none}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(248,240,233,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.bar{max-width:1280px;margin:0 auto;padding:0 40px;height:84px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;transition:height .3s}
+header.solid .bar{height:62px}
+.bar ul{display:flex;gap:30px}
+.bar ul.r{justify-content:flex-end}
+.bar a{text-decoration:none;font:700 .74rem var(--sans);letter-spacing:.22em;text-transform:uppercase;transition:color .2s}
+.bar ul a:hover{color:var(--coral)}
+.logo{font:italic 700 1.9rem var(--serif);color:var(--green);letter-spacing:-.03em}
+.logo b{color:var(--coral);font-style:normal}
+.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;position:relative;z-index:60;justify-self:end}
+.burger span,.burger::before,.burger::after{content:"";position:absolute;left:10px;right:10px;height:2px;background:var(--green);transition:transform .3s,opacity .3s}
+.burger::before{top:15px}.burger span{top:21px}.burger::after{top:27px}
+.burger.open::before{transform:translateY(6px) rotate(45deg)}
+.burger.open span{opacity:0}
+.burger.open::after{transform:translateY(-6px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;z-index:55}
+.mnav.open{opacity:1;pointer-events:auto}
+.mnav ul{display:grid;gap:22px;text-align:center}
+.mnav a{text-decoration:none;font:italic 700 2.2rem var(--serif);color:var(--green)}
+
+/* hero (magazine cover) */
+.hero{position:relative;min-height:100vh;padding:120px 40px 60px;display:flex;flex-direction:column;justify-content:center;max-width:1280px;margin:0 auto}
+.hero::before{content:"";position:absolute;inset:0 0 0 50%;width:100vw;margin-left:-50vw;z-index:-1;background:radial-gradient(520px 520px at 50% 45%,rgba(241,211,200,.9),transparent 70%)}
+.cover{display:grid;grid-template-columns:1fr minmax(300px,410px) 1fr;align-items:center}
+.nm{font:700 clamp(4.4rem,13vw,11.5rem)/.9 var(--serif);letter-spacing:-.04em;position:relative;z-index:3;pointer-events:none}
+.nm.l{text-align:right;margin-right:-5vw;color:var(--green)}
+.nm.r{margin-left:-5vw;color:var(--coral);font-style:italic}
+.pic{position:relative;z-index:2}
+.pic .ph{aspect-ratio:3/4;border-radius:200px 200px 24px 24px;box-shadow:0 30px 60px rgba(15,61,51,.28)}
+.pic::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:200px 200px 24px 24px;background:var(--green);z-index:-1}
+.badge{position:absolute;z-index:4;right:-52px;bottom:42px;width:128px;height:128px;border-radius:50%;background:var(--bg);box-shadow:0 12px 30px rgba(15,61,51,.25);display:grid;place-items:center}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge text{font:700 10.6px var(--sans);letter-spacing:.22em;fill:var(--green)}
+.badge b{font:italic 700 1.7rem var(--serif);color:var(--coral)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;padding-top:26px;border-top:1px solid var(--ink)}
+.lines div small{font:700 .66rem var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--coral)}
+.lines div b{display:block;font:700 1.35rem/1.25 var(--serif);margin-top:4px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;justify-content:center}
+.btn{display:inline-block;padding:15px 34px;border-radius:999px;font:700 .76rem var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--green);transition:background .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--green);color:var(--bg)}
+.btn.main:hover{background:var(--coral);border-color:var(--coral)}
+.btn.ghost{color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:var(--bg)}
+
+section.s{padding:120px 0}
+
+/* about */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.about .pw{position:relative;max-width:440px}
+.about .pw::before{content:"";position:absolute;inset:-18px 18px 18px -18px;background:var(--blush);border-radius:24px}
+.about .pw .ph{position:relative;aspect-ratio:4/5;border-radius:24px}
+.about p{color:var(--muted)}
+.about p+p{margin-top:18px}
+.about p:first-of-type::first-letter{float:left;font:700 4.6rem/.8 var(--serif);color:var(--coral);padding:8px 12px 0 0}
+.about b{color:var(--ink)}
+.stats{display:flex;gap:44px;margin-top:38px;padding-top:26px;border-top:1px solid var(--line)}
+.stats strong{display:block;font:700 3.4rem/1 var(--serif);color:var(--green)}
+.stats span{font:700 .66rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+/* films rail */
+.films{background:var(--green);color:var(--bg);padding:110px 0}
+.films .kicker{color:var(--blush)}
+.films h2 i{color:var(--blush)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:40px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--blush);background:none;color:var(--blush);font-size:1.4rem;cursor:pointer;transition:background .25s,color .25s}
+.arrows button:hover{background:var(--blush);color:var(--green)}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(32px,calc((100vw - 1116px)/2)) 24px;scrollbar-width:thin;scrollbar-color:var(--blush) transparent}
+.card{flex:0 0 min(300px,78vw);aspect-ratio:3/4.3;position:relative;border-radius:22px;overflow:hidden;scroll-snap-align:start;color:#fff;transition:transform .35s}
+.card:hover{transform:translateY(-8px)}
+.card .ph{position:absolute;inset:0}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,42,35,.15) 30%,rgba(10,42,35,.92))}
+.card .t{position:absolute;z-index:2;left:22px;right:22px;bottom:22px}
+.card .no{position:absolute;z-index:2;top:14px;right:20px;font:italic 700 3.6rem/1 var(--serif);color:rgba(255,255,255,.85)}
+.card small{font:700 .64rem var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--blush)}
+.card h3{font:700 1.85rem/1.1 var(--serif);margin:6px 0 4px}
+.card p{font-size:.92rem;line-height:1.5;color:#dfe9e5}
+.card .tg{position:absolute;z-index:2;top:20px;left:20px;background:var(--coral);padding:5px 14px;border-radius:999px;font:700 .64rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
+
+/* credits */
+.credits{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.list li{display:flex;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .3s,color .3s}
+.list li:hover{padding-left:14px;color:var(--coral)}
+.list li:first-child{border-top:1px solid var(--ink)}
+.list em{font:italic 500 1rem var(--serif);color:var(--coral);min-width:34px}
+.list b{font:700 clamp(1.5rem,3vw,2.1rem)/1.15 var(--serif);flex:1}
+.list span{font:700 .64rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+/* banner */
+.banner{position:relative;padding:200px 24px;text-align:center;overflow:hidden;color:#fff}
+.banner>.ph{position:absolute;inset:0}
+.banner>.ph::before{display:none}
+.banner::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(10,42,35,.66)}
+.banner blockquote{position:relative;z-index:2;max-width:900px;margin:0 auto;font:italic 700 clamp(2.2rem,6vw,4.6rem)/1.12 var(--serif)}
+.banner cite{position:relative;z-index:2;display:block;margin-top:24px;font:700 .74rem var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--blush);font-style:normal}
+
+/* gallery masonry */
+.gal{columns:3;column-gap:18px}
+.gal button{all:unset;cursor:zoom-in;display:block;position:relative;margin-bottom:18px;break-inside:avoid;border-radius:20px;overflow:hidden;width:100%}
+.gal button .ph{width:100%;aspect-ratio:var(--r);transition:transform .7s}
+.gal button:hover .ph{transform:scale(1.05)}
+.gal button::after{content:attr(data-cap);position:absolute;left:14px;bottom:14px;background:var(--bg);padding:5px 14px;border-radius:999px;font:700 .64rem var(--sans);letter-spacing:.18em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
+.gal button:hover::after,.gal button:focus-visible::after{opacity:1;transform:none}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(10,42,35,.96);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb .fr{display:grid;place-items:center}
+.lb .fr img{max-width:92vw;max-height:86vh;object-fit:contain;display:block;border-radius:14px}
+.lb .fr .none{width:min(80vw,420px);aspect-ratio:4/5;background:var(--g);border-radius:14px}
+.lb button{all:unset;cursor:pointer;position:absolute;font-size:2.4rem;line-height:1;padding:14px 18px;z-index:2;color:var(--bg)}
+.lb button:hover{color:var(--blush)}
+.lb .x{top:8px;right:10px}.lb .p{left:2px;top:50%}.lb .n{right:2px;top:50%}
+.lb .cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:700 .72rem var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--blush)}
+
+/* profile */
+.profile{background:var(--blush);padding:120px 0}
+.pgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.pgrid .ph{aspect-ratio:3/4;border-radius:24px;box-shadow:0 26px 50px rgba(15,61,51,.25)}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:34px}
+.sizes div{background:var(--green);color:var(--bg);border-radius:18px;padding:18px 10px;text-align:center}
+.sizes b{display:block;font:700 1.6rem/1.1 var(--serif);color:var(--blush)}
+.sizes span{font:700 .6rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.cols dl{border-top:1px solid var(--ink)}
+.cols div{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(21,33,29,.18)}
+.cols dt{font:700 .66rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-top:5px}
+.cols dd{font:700 1rem/1.4 var(--sans);text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{background:var(--bg);border-radius:999px;padding:7px 18px;font:700 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+
+/* contact */
+.contact{padding:120px 0}
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+.contact h2{font-size:clamp(3rem,7.5vw,6rem)}
+.contact .info{margin-top:30px;display:grid;gap:6px}
+.contact .info a{font:italic 500 clamp(1.3rem,3vw,1.9rem) var(--serif);text-decoration:none;color:var(--green);word-break:break-word}
+.contact .info a:hover{color:var(--coral)}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.soc a{border:1.5px solid var(--green);border-radius:999px;padding:9px 22px;text-decoration:none;font:700 .7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;transition:background .25s,color .25s}
+.soc a:hover{background:var(--green);color:var(--bg)}
+form{background:#fff;border-radius:26px;padding:34px;box-shadow:0 24px 50px rgba(15,61,51,.12)}
+form h3{font:700 1.7rem var(--serif);margin-bottom:18px;color:var(--green)}
+label{display:block;font:700 .66rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+input,textarea{width:100%;border:0;border-bottom:1.5px solid var(--line);background:none;padding:10px 0;font:400 1rem var(--sans);color:var(--ink);border-radius:0}
+input:focus,textarea:focus{outline:0;border-color:var(--coral)}
+textarea{resize:vertical;min-height:110px}
+form .btn{margin-top:26px;cursor:pointer;width:100%;font-family:var(--sans)}
+footer{background:var(--green2);color:var(--blush);padding:28px 32px;text-align:center;font:700 .7rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
+
+@media (max-width:1000px){
+  .gal{columns:2}
+  .credits,.cgrid{gap:50px}
+}
+@media (max-width:860px){
+  .bar{padding:0 20px;height:66px;grid-template-columns:1fr auto}
+  .bar ul{display:none}
+  .logo{justify-self:start}
+  .burger{display:block}
+  .hero{padding:96px 22px 50px}
+  .cover{grid-template-columns:1fr;justify-items:center;gap:0}
+  .nm.l,.nm.r{text-align:center;margin:0}
+  .nm{font-size:clamp(4.2rem,20vw,7rem)}
+  .nm.l{order:1}.pic{order:2;width:min(320px,82%);margin:10px 0 22px}.nm.r{order:3;margin-top:-8px}
+  .badge{right:-34px;bottom:26px;width:104px;height:104px}
+  .badge text{font-size:10px}
+  .lines{grid-template-columns:1fr;gap:18px;margin-top:40px}
+  .about,.pgrid,.credits,.cgrid{grid-template-columns:1fr;gap:46px}
+  .about .pw{margin:0 auto;width:min(380px,88%)}
+  .pgrid .ph{max-width:340px;margin:0 auto}
+  section.s,.profile,.contact,.films{padding:80px 0}
+  .wrap{padding:0 22px}
+  .rail{padding:0 22px 24px}
+  .banner{padding:120px 22px}
+}
+@media (max-width:640px){
+  .stats{gap:26px}.stats strong{font-size:2.6rem}
+  .sizes{grid-template-columns:1fr 1fr}
+  .cols{grid-template-columns:1fr}
+  .gal{column-gap:12px}.gal button{margin-bottom:12px;border-radius:14px}
+  .head{align-items:flex-start;flex-direction:column}
+  form{padding:26px 22px}
+  .list span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .badge svg{animation:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header id="hd"><div class="bar">
+  <ul><li><a href="#about">About</a></li><li><a href="#films">Films</a></li></ul>
+  <a class="logo" href="#top" aria-label="Swathi Shetty, home">S<b>.</b>S</a>
+  <ul class="r"><li><a href="#gallery">Gallery</a></li><li><a href="#profile">Profile</a></li><li><a href="#contact">Contact</a></li></ul>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+</div></header>
+<nav class="mnav" id="mnav"><ul>
+  <li><a href="#about">About</a></li><li><a href="#films">Films</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#profile">Profile</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+
+<main>
+<section class="hero" id="top">
+  <div class="cover">
+    <div class="nm l">Swathi</div>
+    <div class="pic">
+      <div class="ph" data-n="1" data-alt="Swathi Shetty"></div>
+      <div class="badge">
+        <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="c" d="M64 64m-48 0a48 48 0 1 1 96 0a48 48 0 1 1 -96 0"/></defs><text><textPath href="#c">ACTRESS · MODEL · BANGALORE · </textPath></text></svg>
+        <b>SS</b>
+      </div>
+    </div>
+    <div class="nm r">Shetty</div>
+  </div>
+  <div class="btns">
+    <a class="btn main" href="#films">See my films</a>
+    <a class="btn ghost" href="#contact">Book me</a>
+  </div>
+  <div class="lines">
+    <div><small>Lead role</small><b>Gauji Gamat, Tulu film, April 2023</b></div>
+    <div><small>Coming next</small><b>Vikram Bethal, Kannada film</b></div>
+    <div><small>Brands</small><b>Jos Alukkas, Malabar Gold, Jayalakshmi Silks</b></div>
+  </div>
+</section>
+
+<section class="s" id="about">
+  <div class="wrap about">
+    <div class="pw rv"><div class="ph" data-n="2" data-alt="Swathi Shetty portrait"></div></div>
+    <div class="rv">
+      <p class="kicker">About me</p>
+      <h2>From Udupi, <i>to the screen</i></h2>
+      <p>I'm Swathi Shetty, a 25-year-old actress and model from <b>Udupi</b>, now living in <b>Bangalore</b>. I hold an M.Com degree, but the camera has always pulled me harder than the ledger.</p>
+      <p>I made my debut as the lead in the Tulu film <b>Gauji Gamat</b> (April 2023), and my next film is the Kannada release <b>Vikram Bethal</b>. Alongside films, I've worked on music videos and ad campaigns for well-known jewellery and clothing brands. I speak <b>English, Kannada, Hindi and Tulu</b>.</p>
+      <div class="stats">
+        <div><strong>4</strong><span>Languages</span></div>
+        <div><strong>2</strong><span>Pageants</span></div>
+        <div><strong>3+</strong><span>Brand shoots</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="films" id="films">
+  <div class="wrap head">
+    <div>
+      <p class="kicker">Screen work</p>
+      <h2 style="margin-bottom:0">Films <i>&amp; music videos</i></h2>
+    </div>
+    <div class="arrows"><button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="card"><div class="ph" data-n="12" data-alt="Gauji Gamat" style="--g:linear-gradient(160deg,#e0553b,#0f3d33)"></div><span class="tg">Lead role</span><span class="no">01</span><div class="t"><small>Tulu film · April 2023</small><h3>Gauji Gamat</h3><p>My debut feature, released in April 2023.</p></div></article>
+    <article class="card"><div class="ph" data-n="6" data-alt="Vikram Bethal" style="--g:linear-gradient(160deg,#f1d3c8,#0f3d33)"></div><span class="tg">Upcoming</span><span class="no">02</span><div class="t"><small>Kannada film</small><h3>Vikram Bethal</h3><p>My next film, coming soon.</p></div></article>
+    <article class="card"><div class="ph" data-n="8" data-alt="Saddilla Meravanige" style="--g:linear-gradient(160deg,#c9a38f,#0a2a23)"></div><span class="tg">Music video</span><span class="no">03</span><div class="t"><small>Music video</small><h3>Saddilla Meravanige</h3><p>Featured in the music video.</p></div></article>
+    <article class="card"><div class="ph" data-n="10" data-alt="Jigga" style="--g:linear-gradient(160deg,#e0a090,#0f3d33)"></div><span class="tg">Music video</span><span class="no">04</span><div class="t"><small>Music video</small><h3>Jigga</h3><p>Featured in the music video.</p></div></article>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap credits">
+    <div class="rv">
+      <p class="kicker">Pageants</p>
+      <h2>On the <i>ramp</i></h2>
+      <ul class="list"><li><em>01</em><b>Miss Manipal</b><span>Pageant</span></li><li><em>02</em><b>Miss Body Beautiful</b><span>Pageant</span></li></ul>
+    </div>
+    <div class="rv">
+      <p class="kicker">Ad campaigns</p>
+      <h2>For the <i>brands</i></h2>
+      <ul class="list"><li><em>01</em><b>Jos Alukkas</b><span>Jewellery</span></li><li><em>02</em><b>Malabar Gold</b><span>Jewellery</span></li><li><em>03</em><b>Jayalakshmi Silks</b><span>Silks</span></li><li><em>04</em><b>+ more clothing brands</b><span>Fashion</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="banner">
+  <div class="ph" data-n="3" data-alt="" style="--g:linear-gradient(120deg,#0f3d33,#0a2a23)"></div>
+  <blockquote class="rv">“Every frame tells a story. Make it yours.”</blockquote>
+  <cite class="rv">Swathi Shetty</cite>
+</section>
+
+<section class="s" id="gallery">
+  <div class="wrap">
+    <p class="kicker">Gallery</p>
+    <h2>Portfolio <i>shots</i></h2>
+    <p style="color:var(--muted);max-width:52ch;margin-bottom:48px">Portraits, fashion shoots and film looks. Tap any photo to enlarge.</p>
+    <div class="gal rv" id="gal"></div>
+  </div>
+</section>
+
+<section class="profile" id="profile">
+  <div class="wrap">
+    <p class="kicker" style="color:var(--green)">Profile</p>
+    <h2>Quick <i>details</i></h2>
+    <p style="color:var(--muted);max-width:52ch;margin-bottom:48px">Everything casting teams and brands usually ask for.</p>
+    <div class="pgrid">
+      <div class="ph rv" data-n="13" data-alt="Swathi Shetty profile photo"></div>
+      <div class="rv">
+        <div class="sizes">
+          <div><b>5'7"</b><span>Height</span></div>
+          <div><b>65 kg</b><span>Weight</span></div>
+          <div><b>34·32·38</b><span>Bust · Waist · Hip</span></div>
+          <div><b>11 US</b><span>Shoe size</span></div>
+        </div>
+        <div class="cols">
+          <dl>
+            <div><dt>Name</dt><dd>Swathi Shetty</dd></div>
+            <div><dt>Gender</dt><dd>Female</dd></div>
+            <div><dt>Age</dt><dd>25</dd></div>
+            <div><dt>Hometown</dt><dd>Udupi</dd></div>
+            <div><dt>Based in</dt><dd>Bangalore</dd></div>
+            <div><dt>Education</dt><dd>M.Com</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Profession</dt><dd>Acting, Modeling</dd></div>
+            <div><dt>Skin tone</dt><dd>Fair</dd></div>
+            <div><dt>Eyes</dt><dd>Brown</dd></div>
+            <div><dt>Hair</dt><dd>Black</dd></div>
+            <div><dt>Status</dt><dd>Single</dd></div>
+            <div><dt>Languages</dt><dd>English, Kannada, Hindi, Tulu</dd></div>
+          </dl>
+        </div>
+        <div class="chips"><span>Comfortable in:</span><span>Indian</span><span>Western</span><span>Shorts</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div class="rv">
+      <p class="kicker">Contact</p>
+      <h2>Let's make something <i>memorable.</i></h2>
+      <p style="color:var(--muted);max-width:44ch">For films, ad shoots, music videos and fashion work, send me a message.</p>
+      <div class="info">
+        <a href="mailto:swathi.shetty@example.com">swathi.shetty@example.com</a>
+      </div>
+      <div class="soc">
+        <a href="https://www.instagram.com/theswathishetty?jplx=MTZ6bTh0dzJxMGozZQ==">Instagram</a>
+        <a href="https://wa.me/910000000000">WhatsApp</a>
+        <a href="https://youtube.com/@your-channel">YouTube</a>
+      </div>
+    </div>
+    <form class="rv" id="form">
+      <h3>Send a message</h3>
+      <label for="fn">Your name</label><input id="fn" required>
+      <label for="fe">Your email</label><input id="fe" type="email" required>
+      <label for="fm">Message</label><textarea id="fm" required></textarea>
+      <button class="btn main" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Swathi Shetty · Actress &amp; Model · Bangalore</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">×</button>
+  <button class="p" aria-label="Previous photo">‹</button>
+  <div class="fr" id="fr"></div>
+  <button class="n" aria-label="Next photo">›</button>
+  <div class="cap" id="cap"></div>
+</div>
+
+<script>
+/* ===== PHOTOS =====
+   Files go in the "images" folder named img-1 ... img-14 (.jpg, .jpeg, .png or .webp all work).
+   1 hero · 2 about · 3 banner · 4-11 gallery · 12, 6, 8, 10 film cards · 13 profile · 14 spare */
+var EXT=['jpg','jpeg','JPG','JPEG','png','PNG','webp'],cache={};
+function find(n){
+  if(cache[n])return cache[n];
+  cache[n]=new Promise(function(done){
+    var i=0;
+    (function t(){
+      if(i>=EXT.length)return done(null);
+      var im=new Image();
+      im.onload=function(){done(im.src)};
+      im.onerror=function(){i++;t()};
+      im.src='images/img-'+n+'.'+EXT[i];
+    })();
+  });
+  return cache[n];
+}
+function fill(el){
+  find(el.dataset.n).then(function(src){
+    if(!src)return;
+    var im=document.createElement('img');
+    im.src=src;im.alt=el.dataset.alt||'';im.decoding='async';
+    el.appendChild(im);
+  });
+}
+
+var shots=[
+  {n:4, name:'Portrait',        r:'4/5',g:'linear-gradient(160deg,#f1d3c8,#2e6a5a)'},
+  {n:5, name:'Fashion shoot',   r:'1/1',g:'linear-gradient(160deg,#e8b8a8,#0f3d33)'},
+  {n:7, name:'Traditional look',r:'3/4',g:'linear-gradient(160deg,#e0553b,#0f3d33)'},
+  {n:9, name:'Close-up',        r:'4/3',g:'linear-gradient(160deg,#f1d3c8,#8a4a3a)'},
+  {n:11,name:'Film look',       r:'4/5',g:'linear-gradient(160deg,#c9a38f,#0a2a23)'},
+  {n:14,name:'Editorial',       r:'1/1',g:'linear-gradient(160deg,#e8b8a8,#2e6a5a)'},
+  {n:8, name:'Western look',    r:'3/4',g:'linear-gradient(160deg,#d9c0b2,#0f3d33)'},
+  {n:6, name:'Brand campaign',  r:'4/5',g:'linear-gradient(160deg,#e0a090,#0a2a23)'}
+];
+var gal=document.getElementById('gal');
+shots.forEach(function(s,i){
+  var b=document.createElement('button');
+  b.dataset.cap=s.name;b.setAttribute('aria-label','Open photo: '+s.name);
+  b.innerHTML='<div class="ph" data-n="'+s.n+'" data-alt="'+s.name+'" style="--g:'+s.g+';--r:'+s.r+'"></div>';
+  b.onclick=function(){openLb(i)};
+  gal.appendChild(b);
+});
+document.querySelectorAll('.ph[data-n]').forEach(fill);
+
+var lb=document.getElementById('lb'),fr=document.getElementById('fr'),cap=document.getElementById('cap'),cur=0,last;
+function show(i){
+  cur=(i+shots.length)%shots.length;
+  var s=shots[cur];
+  cap.textContent=s.name+'  ·  '+(cur+1)+' / '+shots.length;
+  fr.innerHTML='<div class="none" style="--g:'+s.g+'"></div>';
+  find(s.n).then(function(src){
+    if(src&&shots[cur]===s)fr.innerHTML='<img src="'+src+'" alt="'+s.name+'">';
+  });
+}
+function openLb(i){last=document.activeElement;show(i);lb.classList.add('open');lb.querySelector('.x').focus()}
+function closeLb(){lb.classList.remove('open');if(last)last.focus()}
+lb.querySelector('.x').onclick=closeLb;
+lb.querySelector('.p').onclick=function(){show(cur-1)};
+lb.querySelector('.n').onclick=function(){show(cur+1)};
+lb.onclick=function(e){if(e.target===lb||e.target===fr)closeLb()};
+document.addEventListener('keydown',function(e){
+  if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();
+  if(e.key==='ArrowLeft')show(cur-1);
+  if(e.key==='ArrowRight')show(cur+1);
+});
+var tx=0;
+lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))},{passive:true});
+
+/* films rail arrows */
+var rail=document.getElementById('rail');
+document.getElementById('prev').onclick=function(){rail.scrollBy({left:-322,behavior:'smooth'})};
+document.getElementById('next').onclick=function(){rail.scrollBy({left:322,behavior:'smooth'})};
+
+/* header, menu */
+var hd=document.getElementById('hd'),mn=document.getElementById('mnav'),bg=document.getElementById('burger');
+function sc(){hd.classList.toggle('solid',scrollY>60)}
+addEventListener('scroll',sc,{passive:true});sc();
+function menu(o){mn.classList.toggle('open',o);bg.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){menu(!mn.classList.contains('open'))};
+mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){menu(false)}});
+
+/* contact form opens the visitor's email app */
+document.getElementById('form').onsubmit=function(e){
+  e.preventDefault();
+  var n=document.getElementById('fn').value,em=document.getElementById('fe').value,m=document.getElementById('fm').value;
+  location.href='mailto:swathi.shetty@example.com?subject='+encodeURIComponent('Enquiry from '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+em+')');
+};
+
+/* reveal */
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('on')})}
+</script>
+</body>
+</html>
